@@ -1,0 +1,5 @@
+.phpunit.cache/
+.phpunit.result.cache
+vendor/
+__pycache__/
+.venv/

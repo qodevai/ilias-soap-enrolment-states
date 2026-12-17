@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  Product: EnrolmentStates, a SoapHook plugin for ILIAS 10. It mirrors enrolment states of other
+  systems (such as an HR system) with their history, per course and user, in its own table.
+  The plugin is a mirror. It changes no ILIAS membership, sends no mail and starts no workflow.
+
+  Sibling plugin with the same house style: qodevai/ilias-soap-course-fields (GPL-3.0-only).
+  The rows are personal data. Examples and tests contain no real names or customer data.
+
+rules:
+  proposal:
+    - Always list what is explicitly out of scope, with the consequence
+  specs:
+    - Write scenarios from the perspective of a SOAP caller or an ILIAS administrator
